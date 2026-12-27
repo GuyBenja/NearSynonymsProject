@@ -1,5 +1,7 @@
 # Near Synonyms Project
 
+See the [repository overview](../README.md) for the project context, team contributions, and selected source files.
+
 ## Overview
 
 The _Near Synonyms_ project is an innovative educational tool designed to help users understand the subtle differences between near-synonym words. Using advanced Natural Language Processing (NLP) techniques, the app identifies the most contextually appropriate synonym in various scenarios. The project features both learning and gaming components to enhance user comprehension.
@@ -25,7 +27,7 @@ The _Near Synonyms_ project is an innovative educational tool designed to help u
 - **Frontend**: React Native
 - **Backend**: Node.js with OpenAI API integration
 - **Navigation**: React Navigation
-- **Storage**: AWS (EC2)
+- **Backend hosting (team project)**: AWS (EC2)
 - **Styling**: Custom React Native styles
 - **Version Control**: Git and GitHub
 
@@ -34,7 +36,7 @@ The _Near Synonyms_ project is an innovative educational tool designed to help u
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/NearSynonyms/NearSynonymsProject.git
+   git clone https://github.com/GuyBenja/NearSynonymsProject.git
    ```
 
 2. Navigate to the project directory:
@@ -55,8 +57,11 @@ The _Near Synonyms_ project is an innovative educational tool designed to help u
    npm start
    ```
 
+The commands above reflect the original development setup. The app depends on compatible Expo tooling, Clerk configuration, and external services; a clean end-to-end run has not been reverified. Do not distribute private OpenAI or other service credentials in a mobile app. Use a secure server-side integration for production AI requests.
+
 ## Usage
 
 - **Learn Mode**: Users are presented with two similar words and asked to choose the most fitting word for the given sentence.
 - **Game Mode**: Players answer timed synonym questions to test their knowledge.
-- **Profile**: Users can track their
+- **Profile and History**: Users can manage their preferences and review prior quiz results.
+
